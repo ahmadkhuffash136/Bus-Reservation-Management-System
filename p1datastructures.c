@@ -1,5 +1,4 @@
 //ahmad khuffash
-//1180537
 //sec1
 
 #include <stdio.h>
